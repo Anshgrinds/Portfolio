@@ -5,9 +5,12 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-10b981?logo=githubpages&logoColor=white)](https://anshgrinds.github.io/Portfolio/)
 [![Three.js](https://img.shields.io/badge/3D%20WebGL-Three.js-black?logo=threedotjs)](https://threejs.org/)
 [![GSAP](https://img.shields.io/badge/Motion-GSAP%20%2B%20ScrollTrigger-88CE02)](https://gsap.com/)
+[![Assets](https://img.shields.io/badge/Blender%20Sources-GitHub%20Releases-f59e0b?logo=blender&logoColor=white)](https://github.com/Anshgrinds/Portfolio/releases/tag/blender-assets)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A framework-free, interactive personal portfolio built with **HTML, CSS, vanilla JavaScript, Three.js (WebGL), and GSAP** — showcasing multidisciplinary work across software engineering, interactive web apps, brand design, and 3D Blender environments.
+![Interactive 3D Portfolio Preview](docs/preview.png)
+
+A framework-free, interactive personal portfolio built with **HTML, CSS, vanilla JavaScript, Three.js (WebGL), and GSAP** — showcasing multidisciplinary work across software engineering, interactive web apps, brand design, and 3D Blender environments. Downloadable `.blend` source files are hosted via [GitHub Releases](https://github.com/Anshgrinds/Portfolio/releases/tag/blender-assets), and gallery renders are served as lazy-loaded WebP assets.
 
 ---
 
